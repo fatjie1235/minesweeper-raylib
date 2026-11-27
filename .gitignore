@@ -1,0 +1,12 @@
+# 构建产物
+*.exe
+*.o
+*.obj
+*.dll
+*.ilk
+*.pdb
+
+# 编辑器/系统杂项
+.vscode/ipch/
+Thumbs.db
+desktop.ini

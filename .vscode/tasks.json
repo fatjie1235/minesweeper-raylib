@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "type": "cppbuild",
+      "label": "C++: 构建扫雷 (raylib)",
+      "command": "D:/InstallBag/mingw/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r6/mingw64/bin/g++.exe",
+      "args": [
+        "-fdiagnostics-color=never",
+        "-std=c++17",
+        "-g",
+        "-Wall",
+        "-Wextra",
+        "-O2",
+        "-static",
+        "${workspaceFolder}/main.cpp",
+        "${workspaceFolder}/minesweeper.cpp",
+        "-o",
+        "${workspaceFolder}/minesweeper.exe",
+        "-I",
+        "D:/InstallBag/raylib-5.5/include",
+        "-L",
+        "D:/InstallBag/raylib-5.5/lib",
+        "-lraylib",
+        "-lopengl32",
+        "-lgdi32",
+        "-lwinmm"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": ["$gcc"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "detail": "编译 main.cpp + minesweeper.cpp 并链接 raylib，输出 minesweeper.exe"
+    }
+  ]
+}
